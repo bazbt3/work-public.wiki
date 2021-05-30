@@ -1,0 +1,7 @@
+Welcome to the work-public wiki!
+
+Intended to test if GitHub wikis are useful - prior to a potential personal hosting package downgrade.
+
+Using MediaWiki syntax for the Home page.
+
+[[Standards|Standards]]
